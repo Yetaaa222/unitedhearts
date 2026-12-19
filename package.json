@@ -1,0 +1,23 @@
+{
+  "name": "unitedhearts",
+  "version": "1.0.0",
+  "description": "United Hearts Foundation website - A Little Goes a Long Way",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Yetaaa222/unitedhearts.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Yetaaa222/unitedhearts/issues"
+  },
+  "homepage": "https://github.com/Yetaaa222/unitedhearts#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
